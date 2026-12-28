@@ -14,7 +14,7 @@ options:
   google_client_id: null
   google_client_secret: null
   better_auth_secret: null
-  better_auth_url: https://fm.aleh-lab.com
+  better_auth_url: null
   admin_email: null
 schema:
   google_client_id: str
