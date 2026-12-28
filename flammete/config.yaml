@@ -1,0 +1,24 @@
+---
+name: Flammete
+version: "1.0.0"
+slug: flammete
+description: Tracks the expenses and income of one household.
+url: https://github.com/Tiktack/flamette-money
+arch:
+  - aarch64
+image: ghcr.io/tiktack/flammete
+# Stopped during a backup, so that the copy of the SQLite database is complete.
+backup: cold
+# No ports: the Cloudflared app reaches it at http://3952562e-flammete:3100.
+options:
+  google_client_id: null
+  google_client_secret: null
+  better_auth_secret: null
+  better_auth_url: https://fm.aleh-lab.com
+  admin_email: null
+schema:
+  google_client_id: str
+  google_client_secret: password
+  better_auth_secret: password
+  better_auth_url: url
+  admin_email: email
