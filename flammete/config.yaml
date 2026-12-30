@@ -1,6 +1,6 @@
 ---
 name: Flammete
-version: "1.0.0"
+version: "1.1.0"
 slug: flammete
 description: Tracks the expenses and income of one household.
 url: https://github.com/Tiktack/flamette-money
